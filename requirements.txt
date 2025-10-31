@@ -1,0 +1,7 @@
+geopandas
+contextily
+matplotlib
+shapely
+pyproj
+fiona
+rtree
